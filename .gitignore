@@ -1,0 +1,20 @@
+# Dependencies
+[Dd]ependencies/
+[Pp]ackages/
+*.nupkg
+*.nuget.props
+*.nuget.targets
+
+# Tooling
+[Tt]ools/
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.suo
+*.user
+*.sln.docstates
